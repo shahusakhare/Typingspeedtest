@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">  
+  <title>Typing Speed Test </title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <!-- Start Page -->
+  <div class="start-page">
+    <h1>Welcome to Velocity Keys</h1>
+    <p>This game tests your typing speed and accuracy. You will be given a random paragraph to type within a specified time limit. Try to type as accurately and quickly as possible. Are you ready to start?</p>
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+ <!-- Main Game Section -->
+<div class="wrapper" style="display: none;">
+  <div class="duration-select">
+    <label for="duration">Select Test Duration:</label>
+    <select id="duration">
+      <option value="30">30 seconds</option>
+      <option value="60">1 minute</option>
+      <option value="90">1 minute 30 seconds</option>
+      <!-- Add more options as needed -->
+    </select>
+  </div>
+  <input type="text" class="input-field">
+  <div class="content-box">
+    <div class="typing-text">
+      <p></p>
+    </div>
+    <div class="content">
+      <ul class="result-details">
+        <li class="time">
+          <p>Time Left:</p>
+          <span><b id="time-left">60</b>s</span>
+        </li>
+        <li class="mistake">
+          <p>Mistakes:</p>
+          <span>0</span>
+        </li>
+        <li class="wpm">
+          <p>WPM:</p>
+          <span>0</span>
+        </li>
+        <li class="accuracy">
+          <p>Accuracy:</p>
+          <span>0</span>
+        </li>
+      </ul>
+      <button>Try Again</button>
+    </div>
+  </div>
+</div>
+
+
+  <script src="js/paragraphs.js"></script>
+  <script src="js/script.js"></script>
+
+  <script>
+    function startGame() {
+      document.querySelector('.start-page').style.display = 'none';
+      document.querySelector('.wrapper').style.display = 'block';
+      // Additional logic to start the game if needed
+    }
+  </script>
+</body>
+</html>
